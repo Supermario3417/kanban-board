@@ -1,0 +1,104 @@
+body {
+    background-color: rgb(19, 19, 19);
+}
+
+
+.kanban {
+    display: flex;
+    padding: 30px;
+    width: 85vw;
+    background: rgb(129, 129, 0);
+    border-radius: 5px;
+}
+
+.kanban * {
+    font-family: "Orbitron";
+}
+
+.kanban__column {
+    flex: 1;
+}
+
+.kanban__column:not(:last-child) {
+    margin-right: 30px;
+}
+
+.kanban__column-title {
+    margin-bottom: 20px;
+    font-size: 30px;
+    color: white;
+    user-select: none;
+}
+
+.kanban__item {
+    position: relative;
+    padding: 10px 15px;
+    margin-bottom: 10px;
+    box-sizing: border-box;
+    background: rgb(56, 56, 56);
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.kanban__item-input {
+    min-height: 50px;
+    outline: none;
+    cursor: text;
+}
+
+.kanban__item-delete {
+    position: absolute;
+    top: 5px;
+    right: 5px;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 1.2rem;
+    cursor: pointer;
+    opacity: 0.5;
+    transition: opacity 0.15s ease-in-out;
+}
+
+.kanban__item-delete:hover {
+    opacity: 1;
+    color: yellow;
+}
+
+.kanban__dropzone {
+    height: 10px;
+    transition: background 0.15s, height 0.15s;
+}
+
+.kanban__dropzone--active {
+    height: 20px;
+    background: rgba(0, 0, 0, 0.25);
+}
+
+.kanban__add-item {
+    width: 100%;
+    padding: 10px 0;
+    font-size: 16px;
+    color: white;
+    background: rgba(0, 0, 0, 0.4);
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.15s;
+}
+
+.kanban__add-item:hover {
+    color: rgb(0, 0, 0);
+    background: rgba(255, 255, 255, 0.7);
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.kanban__add-item:active {
+    color: yellow;
+    background: black;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
