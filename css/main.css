@@ -1,5 +1,5 @@
 body {
-    background-color: rgb(19, 19, 19);
+    background-color: rgb(0, 0, 0);
 }
 
 
@@ -25,7 +25,7 @@ body {
 
 .kanban__column-title {
     margin-bottom: 20px;
-    font-size: 30px;
+    font-size: 24px;
     color: white;
     user-select: none;
 }
@@ -101,4 +101,19 @@ body {
     border: none;
     border-radius: 5px;
     cursor: pointer;
+}
+
+.logoImage {
+    height: 90px;
+    position: absolute;
+    bottom: 5px;
+    left: 5px;
+}
+
+footer {
+    font-family: "Orbitron";
+    position: absolute;
+    bottom: 20px;
+    right: 20px;
+    color: yellow;
 }
